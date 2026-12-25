@@ -1,0 +1,26 @@
+[
+    {
+        "Account Number": "123412341234",
+        "Holder Name": "Rahul Sharma",
+        "Account Balance": 11700,
+        "Account Pin": "2840"
+    },
+    {
+        "Account Number": "234523452345",
+        "Holder Name": "Ronak",
+        "Account Balance": "11300",
+        "Account Pin": "9893"
+    },
+    {
+        "Account Number": "345634563456",
+        "Holder Name": "Mohammad Riyaz",
+        "Account Balance": 26200,
+        "Account Pin": "1120"
+    },
+    {
+        "Account Number": "098709879877",
+        "Holder Name": "Himanshu Kumar",
+        "Account Balance": "10000",
+        "Account Pin": "1020"
+    }
+]
