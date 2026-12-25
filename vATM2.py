@@ -1,5 +1,5 @@
 
-# virtual Automated Transaction Machine 
+# virtual Automated Teller Machine 
 import json
 import datetime as dt
 
@@ -16,11 +16,11 @@ for filename in ["Accounts.json", "Transaction_logs.json"]:
             json.dump([], file, indent=4)
 
 
-def user_manual():
+def main_menu():
     manual = """
                 
         |============================|
-        |         USER MANUAL        |
+        |         Main Menu          |
         |============================|
         |    1. Create Account       |
         |    2. Know Details         |
@@ -32,7 +32,7 @@ def user_manual():
     """
     print(manual)
 
-user_manual()
+main_menu()
 
 
 # Create Account
